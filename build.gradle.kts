@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.2.0"
+    kotlin("jvm") version "2.5.0"
     id("com.gradleup.shadow") version "8.3.8"
 }
 
