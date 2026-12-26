@@ -23,7 +23,7 @@ jobs:
         run: |
           ./gradlew shadowJar
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           # Configuring release name and tag.
           name: Build \#${{ github.run_number }}
